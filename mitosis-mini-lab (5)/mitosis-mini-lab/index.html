@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mitosis Mini Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">BIOLOGY · INTERACTIVE MINI PROJECT</p>
+      <h1>Mitosis Mini Lab</h1>
+      <p class="intro">Explore how one parent cell divides to form two genetically identical daughter cells.</p>
+    </header>
+
+    <section class="visual-card" aria-live="polite">
+      <div class="stage-count" id="stage-count">STAGE 1 OF 6</div>
+      <div class="cell-scene" id="cell-scene">
+        <div class="cell"><div class="nucleus"><span class="chromosome c1"></span><span class="chromosome c2"></span></div></div>
+      </div>
+      <h2 id="stage-title">Interphase</h2>
+      <p id="stage-description">The cell grows and copies its DNA. Each chromosome is replicated before division begins.</p>
+    </section>
+
+    <nav class="controls" aria-label="Mitosis stages">
+      <button id="previous" type="button" disabled>← Previous</button>
+      <button id="next" type="button">Next stage →</button>
+    </nav>
+
+    <section class="stage-list">
+      <h3>Stage guide</h3>
+      <div id="stage-buttons" class="stage-buttons"></div>
+    </section>
+
+    <footer>Mini Lab · Learn, explore, repeat.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
